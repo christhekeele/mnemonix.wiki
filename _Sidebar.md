@@ -1,6 +1,6 @@
 [Home](https://github.com/christhekeele/mnemonix/wiki)
 
-[How it works](https://github.com/christhekeele/mnemonix/wiki/Architecture)
+[How Mnemonix works](https://github.com/christhekeele/mnemonix/wiki/Architecture)
 
 Contributing
 
@@ -9,4 +9,4 @@ Contributing
 
 Guides
 
-- [Your guide here](https://github.com/christhekeele/mnemonix/wiki/_new?wiki%5Bname%5D=Howto)
+- [Your guide here](https://github.com/christhekeele/mnemonix/wiki/_new?wiki%5Bname%5D=Howto%3A)
