@@ -1,7 +1,7 @@
 Contributing
 
-- Stores
-- Features
+- [Stores](https://github.com/christhekeele/mnemonix/wiki/Making-a-new-store)
+- [Features]((https://github.com/christhekeele/mnemonix/wiki/Adding-a-new-feature-set)
 
 Guides
 
