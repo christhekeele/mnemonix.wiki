@@ -1,5 +1,7 @@
 [Home](https://github.com/christhekeele/mnemonix/wiki)
 
+[How it works](https://github.com/christhekeele/mnemonix/wiki/Architecture)
+
 Contributing
 
 - [Stores](https://github.com/christhekeele/mnemonix/wiki/Making-a-new-store)
