@@ -1,3 +1,5 @@
+[Home](https://github.com/christhekeele/mnemonix/wiki)
+
 Contributing
 
 - [Stores](https://github.com/christhekeele/mnemonix/wiki/Making-a-new-store)
